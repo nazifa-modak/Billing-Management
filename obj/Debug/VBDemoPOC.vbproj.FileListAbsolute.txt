@@ -1,0 +1,12 @@
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\bin\Debug\VBDemoPOC.exe.config
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\bin\Debug\VBDemoPOC.exe
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\bin\Debug\VBDemoPOC.pdb
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\bin\Debug\VBDemoPOC.xml
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\obj\Debug\VBDemoPOC.vbproj.AssemblyReference.cache
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\obj\Debug\VBDemoPOC.Form1.resources
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\obj\Debug\VBDemoPOC.Resources.resources
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\obj\Debug\VBDemoPOC.vbproj.GenerateResource.cache
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\obj\Debug\VBDemoPOC.vbproj.CoreCompileInputs.cache
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\obj\Debug\VBDemoPOC.exe
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\obj\Debug\VBDemoPOC.xml
+C:\Users\nazifa.s.modak\source\repos\VBDemoPOC\VBDemoPOC\obj\Debug\VBDemoPOC.pdb
